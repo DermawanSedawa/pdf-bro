@@ -1,0 +1,55 @@
+name: pdf_bro
+description: "PDF Bro — 24 free PDF tools and a document scanner."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  syncfusion_flutter_pdf: ^35.2.13
+  pdfrx: ">=2.6.0 <2.7.0"
+  archive: ^4.7.1
+  image: ^4.13.1
+  camera: ^0.12.2
+  image_picker: ^1.2.4
+  file_picker: ^13.4.1
+  path_provider: ^2.1.6
+  share_plus: ^13.3.1
+  url_launcher: ^6.3.3
+  path: ^1.9.1
+  http: ^1.6.0
+  google_mlkit_text_recognition: ^1.0.3
+  google_sign_in: ^6.2.2
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/poppins_regular.ttf
+          weight: 400
+        - asset: assets/fonts/poppins_medium.ttf
+          weight: 500
+        - asset: assets/fonts/poppins_semibold.ttf
+          weight: 600
+    - family: Caveat
+      fonts:
+        - asset: assets/fonts/caveat.ttf
+    - family: Mdi
+      fonts:
+        - asset: assets/fonts/mdi.ttf
